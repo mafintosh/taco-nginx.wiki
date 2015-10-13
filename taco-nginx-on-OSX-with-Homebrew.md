@@ -50,7 +50,7 @@ The easiest solution is to tell taco-nginx which ports to use.
     $ taco-nginx --name my-service --http-port 8080 --https-port 8443 node server.js
 
 
-Option 2: run nginx as root
+# Option 2: run nginx as root
 
-For info on how to do this, see reference materials like [How to start nginx on port 80 at Mac OSX boot up / log in](http://derickbailey.com/2014/12/27/how-to-start-nginx-on-port-80-at-mac-osx-boot-up-log-in/)
+If you want to bind to ports 80 and 443, you will need to run nginx as root and then modify your nginx.conf to use those ports instead of port 8080. For info on how to do this, see reference materials like [How to start nginx on port 80 at Mac OSX boot up / log in](http://derickbailey.com/2014/12/27/how-to-start-nginx-on-port-80-at-mac-osx-boot-up-log-in/)
 
