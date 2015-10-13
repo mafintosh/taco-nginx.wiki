@@ -15,11 +15,11 @@ taco-nginx makes a few assumptions that don't match with homebrew's default setu
 
 ## Set up conf.d and make nginx watch it
 
-Create the `/etc/nginx/conf.d` directory
+First, create the `/etc/nginx/conf.d` directory. If you don't do that, taco-nginx will fail when it tries to write its .conf files into that directory.
 
     $ mkdir -p /etc/nginx/conf.d
 
-Then edit your `/usr/local/etc/nginx/nginx.conf` to look for .conf files in `/etc/nginx/conf.d`.  Add the line `include /etc/nginx/conf.d/*.conf;` at the end of the http section. taco-nginx assumes that its conf files will be loaded in the http scope, not the nginx root scope, so it's important to put this line inside of the curly braces that begin `http {`.  Here's an example:
+Then tell nginx to load any .conf files from `/etc/nginx/conf.d`.  To do this, open your `/usr/local/etc/nginx/nginx.conf` in a text editor and add the line `include /etc/nginx/conf.d/*.conf;` at the end of the http section. taco-nginx assumes that its conf files will be loaded in the http scope, not the nginx root scope, so it's important to put this line inside of the curly braces that begin `http {`.  Here's an example:
 
 ```
 http {
