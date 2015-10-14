@@ -1,3 +1,5 @@
+_The instructions in this page are likely to become stale as the related software evolves. The instructions are based on taco-nginx v1.9.0 and nginx version: nginx/1.8.0_
+
 If you want to use taco-nginx on Mac OSX, you've got to do a little bit of extra work.  These instructions only apply if you're using [homebrew](http://brew.sh/) to install nginx.  
 
 ## Install nginx using homebrew
